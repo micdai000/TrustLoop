@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.env
+.env.local
+.DS_Store
+
+# Development notes
+*.txt
+
+# Test coverage output
+coverage/
+
+# Log files
+*.log
+
+# TypeScript build cache
+tsconfig.tsbuildinfo
